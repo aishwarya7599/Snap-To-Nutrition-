@@ -1,0 +1,35 @@
+apple
+banana
+orange
+grape
+strawberry
+blueberry
+mango
+pineapple
+watermelon
+lemon
+peach
+pear
+plum
+cherry
+kiwi
+tomato
+carrot
+broccoli
+cauliflower
+spinach
+kale
+potato
+sweet potato
+onion
+garlic
+bell pepper
+cucumber
+zucchini
+eggplant
+mushroom
+almond
+walnut
+peanut
+cashew
+pistachio
